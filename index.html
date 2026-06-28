@@ -2,21 +2,201 @@
 <html lang="es">
 <head>
     <meta charset="UTF-8">
-    <title>Mi Página Web</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mecatrónica Automotriz</title>
     <link rel="stylesheet" href="index.css">
 </head>
 <body>
-    <header>
-        <h1>Bienvenido a Mi Página Web</h1>
+
+    <header class="hero">
+        <nav class="navbar">
+            <div class="logo">AutoMecatrónica</div>
+            <ul class="nav-links">
+                <li><a href="#inicio">Inicio</a></li>
+                <li><a href="#sistemas">Sistemas</a></li>
+                <li><a href="#componentes">Componentes</a></li>
+                <li><a href="#examen">Examen</a></li>
+            </ul>
+        </nav>
+
+        <section id="inicio" class="hero-content">
+            <h1>Mecatrónica Automotriz</h1>
+            <p>
+                Aprende sobre computadoras automotrices, tableros, sensores,
+                módulos electrónicos y los componentes que se usan en una tarjeta automotriz.
+            </p>
+            <a href="#componentes" class="btn-primary">Ver componentes</a>
+        </section>
     </header>
+
     <main>
-        <p>Este es un ejemplo sencillo de una web con HTML, CSS y JavaScript.</p>
-        <button id="miBoton">Haz clic aquí</button>
-        <div id="mensaje"></div>
+
+        <section class="section intro">
+            <h2>¿Qué es la mecatrónica automotriz?</h2>
+            <p>
+                La mecatrónica automotriz combina mecánica, electrónica, electricidad,
+                sensores, actuadores y programación para controlar los sistemas modernos
+                de un vehículo. En un automóvil actual existen módulos como la ECU,
+                BCM, ABS, tablero de instrumentos, módulos de iluminación, transmisión,
+                bolsas de aire y más.
+            </p>
+
+            <div class="cards">
+                <div class="card">
+                    <h3>ECU / ECM</h3>
+                    <p>
+                        Es la computadora del motor. Controla inyección, encendido,
+                        sensores, actuadores y comunicación con otros módulos.
+                    </p>
+                </div>
+
+                <div class="card">
+                    <h3>Tablero automotriz</h3>
+                    <p>
+                        Muestra velocidad, RPM, temperatura, nivel de gasolina,
+                        testigos de advertencia y mensajes del vehículo.
+                    </p>
+                </div>
+
+                <div class="card">
+                    <h3>BCM</h3>
+                    <p>
+                        Módulo de carrocería. Controla luces, seguros, limpiaparabrisas,
+                        ventanas eléctricas y funciones de confort.
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <section id="sistemas" class="section dark-section">
+            <h2>Líneas de producto automotriz</h2>
+            <p>
+                Empresas como Marelli fabrican y comercializan distintos sistemas
+                electrónicos y mecánicos para vehículos.
+            </p>
+
+            <div class="system-grid">
+                <div class="system-item">
+                    <h3>Sistemas electrónicos</h3>
+                    <p>Centralitas, módulos de control, ECU, BCM y controladores.</p>
+                </div>
+
+                <div class="system-item">
+                    <h3>Tren motriz</h3>
+                    <p>Componentes relacionados con motor, transmisión y control de potencia.</p>
+                </div>
+
+                <div class="system-item">
+                    <h3>Iluminación automotriz</h3>
+                    <p>Faros, calaveras, LEDs, controladores de luz y sensores.</p>
+                </div>
+
+                <div class="system-item">
+                    <h3>Motor e inyección</h3>
+                    <p>Inyectores, bobinas, sensores y módulos de control del motor.</p>
+                </div>
+
+                <div class="system-item">
+                    <h3>Sistemas eléctricos</h3>
+                    <p>Baterías, fusibles, filtros, conectores, alternador y distribución eléctrica.</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="componentes" class="section">
+            <h2>Componentes electrónicos en computadoras automotrices</h2>
+            <p>
+                Esta tabla muestra piezas comunes que puede llevar una ECU, tablero
+                automotriz o módulo electrónico del vehículo.
+            </p>
+
+            <div class="filters">
+                <input type="text" id="searchInput" placeholder="Buscar componente...">
+
+                <select id="categoryFilter">
+                    <option value="todos">Todas las categorías</option>
+                    <option value="Pasivo">Pasivos</option>
+                    <option value="Protección">Protección</option>
+                    <option value="Activo">Activos</option>
+                    <option value="Integrado">Circuitos integrados</option>
+                    <option value="Tablero">Tablero</option>
+                    <option value="Conexión">Conexión y frecuencia</option>
+                </select>
+            </div>
+
+            <div class="table-container">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Pieza</th>
+                            <th>Categoría</th>
+                            <th>Valor típico</th>
+                            <th>Descripción / función</th>
+                            <th>Si el valor es mayor</th>
+                            <th>Si el valor es menor</th>
+                            <th>Qué puede afectar</th>
+                        </tr>
+                    </thead>
+                    <tbody id="componentsTable">
+                        <!-- Se llena con JavaScript -->
+                    </tbody>
+                </table>
+            </div>
+        </section>
+
+        <section class="section tips">
+            <h2>Consejos básicos para estudiar tarjetas automotrices</h2>
+
+            <ul>
+                <li>Identifica primero la alimentación principal de 12 V.</li>
+                <li>Revisa fusibles, diodos TVS y reguladores de voltaje.</li>
+                <li>Busca capacitores inflados, quemados o con fuga.</li>
+                <li>Usa multímetro para medir continuidad, voltaje y resistencia.</li>
+                <li>No cambies componentes sin revisar su valor y polaridad.</li>
+                <li>En módulos automotrices se recomienda usar componentes de grado automotriz.</li>
+            </ul>
+
+            <p class="warning">
+                Nota: Esta página es educativa. Para reparar una ECU real se necesita
+                diagnóstico correcto, herramienta adecuada y conocimiento de seguridad eléctrica.
+            </p>
+        </section>
+
+        <section id="examen" class="section exam-section">
+            <h2>Examen de práctica</h2>
+            <p>
+                Cuando termines de estudiar los componentes, puedes hacer un pequeño
+                examen para practicar.
+            </p>
+
+            <button id="startQuizBtn" class="btn-primary">Hacer examen</button>
+
+            <div id="quizContainer" class="quiz-container hidden">
+                <div class="quiz-header">
+                    <h3 id="questionTitle">Pregunta</h3>
+                    <p id="questionText"></p>
+                </div>
+
+                <div id="answersContainer" class="answers">
+                    <!-- Respuestas con JS -->
+                </div>
+
+                <button id="nextBtn" class="btn-secondary hidden">Siguiente</button>
+
+                <div id="resultContainer" class="result hidden">
+                    <h3>Resultado final</h3>
+                    <p id="scoreText"></p>
+                    <button id="restartBtn" class="btn-primary">Repetir examen</button>
+                </div>
+            </div>
+        </section>
+
     </main>
+
     <footer>
-        <p>&copy; 2024 Mi Página Web</p>
+        <p>© 2025 AutoMecatrónica | Página educativa de componentes automotrices</p>
     </footer>
+
     <script src="index.js"></script>
 </body>
 </html>
